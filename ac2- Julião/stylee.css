@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: gray;
+    text-align: center;
+    color: white;
+}
+
+.button {
+    padding: 20px 40px;
+    font-size: 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+.button:active {
+    background-color: #444;
+}
+
+#placar {
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+#vencedor {
+    font-size: 36px;
+    color: yellow;
+}
